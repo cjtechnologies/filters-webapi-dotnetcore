@@ -1,0 +1,6 @@
+@ResourceFilterDemo_HostAddress = http://localhost:5124
+
+GET {{ResourceFilterDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

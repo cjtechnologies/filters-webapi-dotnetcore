@@ -1,0 +1,14 @@
+Filters in ASP.NET Core Web API
+https://www.youtube.com/watch?v=WXtcYBKms_g
+
+
+Custom Filters in ASP.NET Core Web API – Action, Resource & Authorization Filters
+https://www.youtube.com/watch?v=7QjZzgb0eho
+
+Time: 36:12 / 1:59:09
+https://dotnettutorials.net/lesson/custom-authorizationfilter-in-asp-net-core-web-api/
+
+
+
+https://dotnettutorials.net/lesson/result-filters-in-asp-net-core-web-api/
+https://www.youtube.com/watch?v=tAbsBc-5NZo
