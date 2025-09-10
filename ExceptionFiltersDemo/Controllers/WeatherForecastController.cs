@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace AuthorizationFilterDemo.Controllers
+namespace ExceptionFiltersDemo.Controllers
 {
     [ApiController]
     [Route("[controller]")]

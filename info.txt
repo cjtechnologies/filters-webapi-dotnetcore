@@ -1,4 +1,5 @@
 Filters in ASP.NET Core Web API
+https://dotnettutorials.net/lesson/filters-in-asp-net-core-web-api/
 https://www.youtube.com/watch?v=WXtcYBKms_g
 
 

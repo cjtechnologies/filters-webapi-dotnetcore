@@ -1,4 +1,4 @@
-namespace AuthorizationFilterDemo
+namespace FiltersDemo
 {
     public class WeatherForecast
     {

@@ -46,7 +46,12 @@ namespace CustomAuthFilterDemo.Controllers
                 // Custom claim with user's unique Id
                 new Claim("UserId", user.Id.ToString()),
             };
-            
+
+            foreach (var permission in user.Permissions ?? [])
+            {
+                claims.Add(new Claim("Permissions", permission));
+            }
+
             if (user.SubscriptionExpiresOn != null)
                 claims.Add(new Claim("SubscriptionExpiresOn", user.SubscriptionExpiresOn.Value.ToString("yyyy-MM-dd")));
 

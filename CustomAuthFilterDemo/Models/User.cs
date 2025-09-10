@@ -9,5 +9,6 @@
         public string SubscriptionLevel { get; set; } = null!; // "Free", "Premium", "Pro"
         public DateTime? SubscriptionExpiresOn { get; set; }
         public string Department { get; set; } = null!;
+        public List<string>? Permissions { get; set; } = null!;
     }
 }

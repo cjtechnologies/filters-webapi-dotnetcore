@@ -74,5 +74,20 @@ namespace AuthorizationFilterDemo.Controllers
         {
             return Ok("You have either Manager OR User role - access granted.");
         }
+
+        [HttpGet("create-policy")]
+        [Authorize]
+        public IActionResult CreatePolicy()
+        {
+            var claims = User.HasClaim(c => c.Type == "Permissions" && c.Value == "Create");
+            if (!claims)
+            {
+                return Unauthorized("User does not have create permission");
+            }
+            //var allow = claims.Where(claims => claims.Type == "Permissions" && claims.Value == "Create").FirstOrDefault()
+            //    ?? throw new UnauthorizedAccessException("User does not have create permission");
+            //var permissions = claims("Permissions");
+            return Ok($"User {User.Identity?.Name} has create policy");
+        }
     }
 }

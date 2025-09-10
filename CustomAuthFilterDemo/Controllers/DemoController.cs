@@ -36,5 +36,13 @@ namespace CustomAuthFilterDemo.Controllers
             // Return HTTP 200 OK with JSON message confirming access during business hours
             return Ok(new { message = "Support ticket API (business hours only) accessed." });
         }
+
+        [HttpGet("permission-check")]
+        [Permission(all: ["View", "List"], any: ["Update", "Create"])]
+        public IActionResult PermissionCheck()
+        {
+            // Return HTTP 200 OK with JSON message confirming access during business hours
+            return Ok(new { message = "User has (view,list) and (update or create) permission." });
+        }
     }
 }
